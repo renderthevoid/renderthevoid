@@ -60,36 +60,6 @@
 	     				</a>
 	      				<br>React
 	   			</td>
-	    			<td align="center" width="96">
-	      				<a href="#debabin-stack">
-						<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="45" height="45" alt="Redux"/>
-	     				</a>
-	      				<br>Redux
-	   			</td>
-				<td align="center" width="96">
-	      				<a href="#debabin-stack">
-            					<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind"/>
-	     				</a>
-	      				<br>Tailwind
-	   			</td>
-	    			<td align="center" width="96">
-	      				<a href="#debabin-stack">
-            					<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="45" height="45" alt="Sass"/>
-	      				</a>
-	      				<br>Sass
-	    			</td>   
-				<td align="center" width="96">
-	      				<a href="#debabin-stack">
-            					<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML"/>
-	     				</a>
-	      				<br>HTML
-	   			</td>
-				<td align="center" width="96">
-	      				<a href="#debabin-stack">
-            					<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" width="45" height="45" alt="Webpack"/>
-	     				</a>
-	      				<br>Webpack
-	   			</td>
 	  		</tr> 
 		</tbody>
 	</table>
